@@ -1,4 +1,4 @@
-import localFont from "next/font/local"
+import localFont from "next/font/local";
 
 // Söhne font family - you need to add the font files to app/fonts/
 // Expected files:
@@ -10,12 +10,12 @@ import localFont from "next/font/local"
 export const soehne = localFont({
   src: [
     {
-      path: "../app/fonts/TestSöhne-Buch.otf",
+      path: "../app/fonts/TestSohne-Buch.otf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../app/fonts/TestSöhneMono-KräftigKursiv.otf",
+      path: "../app/fonts/TestSohneMono-KraftigKursiv.otf",
       weight: "700",
       style: "normal",
     },
@@ -23,4 +23,4 @@ export const soehne = localFont({
   variable: "--font-soehne",
   display: "swap",
   // No fallback - only use Söhne
-})
+});
