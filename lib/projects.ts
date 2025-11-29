@@ -189,24 +189,23 @@ Each chapter of development includes real pull requests reviewed by CodeRabbit f
     year: "2024",
     description:
       "A complete workflow automation platform built from scratch with real-time execution, drag & drop canvas, integrations, and full SaaS infrastructure.",
-    longDescription: `Every tutorial out there teaches you how to use N8N or Zapier, but what if you could build your own instead? In this tutorial, we're building Nodebase, a complete workflow automation platform from scratch—drag-and-drop canvas, realtime execution, and multiple integrations ready to go.
+    longDescription: `Every tool out there teaches you how to use N8N or Zapier, but I wanted something better—so I built my own. Nodebase is my complete workflow automation platform built from scratch: drag-and-drop canvas, real-time execution, powerful integrations, and full SaaS subscription infrastructure.
 
-Plus, we're building the full software-as-a-service layer: payments, subscriptions, free tier, and paywalls. By the end of this tutorial, you'll have a production-ready platform that you can actually ship and charge for.
+I built the entire software-as-a-service layer too—payments, subscriptions, free tier limits, metered usage, and paywalls. It’s a production-ready platform that can be deployed, sold, and scaled.
 
-The heart of any automation platform is the canvas. We'll build a clean interface with trigger nodes and execution nodes. You will learn how to create webhook triggers, Google Form submissions, Stripe event listeners, and even manual triggers. For execution nodes, we'll build AI integrations such as OpenAI, Claude, and Gemini, plus messaging platforms like Discord and Slack, and a generic HTTP request node. Once you understand how these work, you will be able to add any integration you want—Airtable, Notion, SendGrid—the only limit is your imagination.
+The heart of Nodebase is the visual automation canvas. I designed a clean and intuitive interface with trigger nodes and execution nodes. It supports webhook triggers, Google Form submissions, Stripe event listeners, and manual triggers. On the execution side, I implemented AI nodes such as OpenAI, Claude, and Gemini, messaging integrations like Discord and Slack, and a generic HTTP Request node. The architecture is modular, meaning new integrations—Airtable, Notion, SendGrid, and beyond—can be added easily without rebuilding core functionality.
 
-### Practical Example
-We'll start with a Google Form trigger—perfect for collecting customer feedback. When someone submits the form, we'll send that data to OpenAI to analyze and summarize responses, then send the summary to both Discord and Slack to notify your team instantly.
+A real example workflow inside Nodebase starts with a Google Form trigger for capturing customer feedback. When a response is submitted, the data is sent to OpenAI for analysis and summarization, and then the summarized output is posted directly into Discord and Slack to notify the team instantly.
 
-Each node includes a configuration panel to map outputs from previous steps using simple templating. Data flows visually from node to node, and you control how it transforms. During execution, every node updates live using WebSockets. Successes, failures, and progress states are all animated so you can see your workflow happening in real-time.
+Each node includes a configuration panel for mapping outputs from previous steps through visual templating. Data flows between nodes in real-time over WebSockets, and during execution every node updates live with success, failure, and progress states animated on the canvas so the workflow becomes visibly traceable.
 
-All of this is powered by Ingest, which handles background jobs, retries, and real-time messaging, keeping the UI responsive while workflows run reliably in the background.
+Execution is powered by Ingest, which manages background jobs, retries, and real-time messaging to keep the interface responsive while workflows run in the background reliably and securely.
 
-### Production Environment
-We're using Prisma + Neon for a type-safe database layer, Better Auth for authentication, and Polar for payments with free and paid plans including usage billing. Code Rabbit handles AI-powered pull request reviews, and Sentry provides error monitoring and AI agent tracing—including model usage, token counts, cost, duration, and output visibility for every LLM interaction.
+For the production environment, I use Prisma + Neon for a type-safe database layer, Better Auth for authentication, and Polar for payments including free and paid plans with usage-based billing. Code Rabbit handles AI-powered pull-request reviews, and Sentry provides monitoring and AI agent tracing, including model usage breakdowns, token cost, performance timing, and full visibility into every LLM interaction.
 
-### This is more than a coding tutorial
-It's a real-world full-stack development workflow with branching, pull requests, AI review processes, and production observability.
+This is more than a typical development exercise. It represents a real-world full-stack product build with branching workflows, pull requests, AI-assisted review, production metrics, and full observability end-to-end.
+
+Before starting development, I activated an offer for three months of Sentry Team free, and integrated AI monitoring throughout the system during development and testing.
 
 Before we start: use the link to get 3 months of Sentry Team free—we'll use AI monitoring throughout this build.`,
     technologies: [
@@ -233,8 +232,8 @@ Before we start: use the link to get 3 months of Sentry Team free—we'll use AI
       "Implementing realtime execution and monitoring without performance loss, and supporting complex node-based data flows.",
     solution:
       "Leveraged Ingest for background execution with WebSockets powering live UI updates, combined with a structured GitHub workflow pipeline and observability through Sentry.",
-    githubUrl: "https://github.com",
-    liveUrl: "https://example.com",
+    githubUrl: "https://github.com/nityam123-pixle/Nodebase",
+    liveUrl: "https://nodebase-theta.vercel.app/",
   },
 ];
 
